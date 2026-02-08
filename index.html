@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifki Achmad Fahriza</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+
+    <header class="navbar" style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(2, 6, 23, 0.9);
+        backdrop-filter: blur(10px);
+    ">
+        <div class="container">
+            <a href="#"><h1 class="logo">Portofolio</h1></a>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skill</a>
+                <a href="#projects">Portofolio</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="hero">
+        <div class="container">
+            <h2>Halo, Saya <span>Rifki Achmad Fahriza</span></h2>
+            <p>Fullstack Web Developer | Desain Grafis | Administrasi</p>
+            <a href="#projects" class="btn">Lihat Portofolio</a>
+    
+            <div class="social-icons">
+                <a href="https://www.instagram.com/rfahriza.ch/" class="instagram" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/6283160602201" class="whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/rifki-achmad-fahriza-b0506a15a/" class="linkedin" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <!-- <a href="https://github.com/rifkiachmad34" class="github" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a> -->
+            </div>
+        </div>
+    </section>
+
+
+    
+
+    <section id="about" class="section" style="scroll-margin-top:80px;">
+        
+        <div class="container" style="text-align:center;">
+            <!-- FOTO PROFIL -->
+            <img src="img/profile.png" alt="Foto Profil"
+                style="
+                    width:220px;
+                    height:220px;
+                    object-fit:cover;
+                    border-radius:50%;
+                    margin-bottom:25px;
+                    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+                    border:5px solid rgba(255,255,255,0.15);
+                ">
+    
+            
+            <!-- TEKS -->
+            <h2>About</h2>
+            <p style="max-width:650px; margin:0 auto;">
+                Lulusan prodi Sistem Informasi Universitas Muria Kudus (IPK 3,82). 
+                Memiliki pengalaman dalam bidang pemrograman dengan menyelesaikan pelatihan dan sertifikasi Fullstack Web Developer,
+                Desain Grafis , Administrasi serta aktif dalam kegiatan organisasi seperti Himpunan Mahasiswa Sistem Informasi (HMPSI UMK).
+            </p>
+
+            <div class="photo-grid">
+                <img src="img/Galeri4.JPG" onclick="zoom(this)">
+                <img src="img/Galeri2.jpg" onclick="zoom(this)">
+                <img src="img/Galeri7.JPG" onclick="zoom(this)">
+                <img src="img/Galeri5.png" onclick="zoom(this)">
+                <img src="img/Galeri6.jpg" onclick="zoom(this)">
+            </div>
+            
+            <div class="zoom" onclick="this.classList.remove('show')">
+                <img>
+            </div>
+            
+    
+        </div>
+    </section>
+    
+    
+    
+
+    <section id="skills" class="section dark">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills">
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Python</span>
+                <span>Flask</span>
+                <span>MongoDB</span>
+                <span>CorelDraw</span>
+                <span>Capcut</span>
+                <span>MsOffice</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Portofolio</h2>
+    
+            <!-- MENU BUTTON -->
+            <div class="project-menu">
+                <button class="active" onclick="filterProject('website')">Website</button>
+                <button onclick="filterProject('design')">Design</button>
+                <!-- <button onclick="filterProject('project')">Project</button> -->
+            </div>
+    
+            <!-- WEBSITE -->
+            <div class="projects website" style="grid-template-columns: repeat(auto-fit, minmax(420px, 1fr))">
+                <a href="website1.html" class="card">
+                    <img src="img/Citynet SS/1.png">
+                    <div class="card-body">
+                        <h3>Sistem CRM Pembayaran Internet CItynet</h3>
+                        <span class="badge laravel">Laravel</span>
+                    </div>
+                </a>
+
+                <a href="website2.html" class="card">
+                    <img src="img/Puncak/1.png">
+                    <div class="card-body">
+                        <h3>Sistem Puncak Nusantara</h3>
+                        <span class="badge python">Python</span>
+                    </div>
+                </a>
+
+                <a href="website3.html" class="card">
+                    <img src="img/SILORA/1.png">
+                    <div class="card-body">
+                        <h3>Sistem Inventori Logistik dan Peralatan</h3>
+                        <span class="badge laravel">Laravel</span>
+                    </div>
+                </a>
+
+                <a href="website4.html" class="card">
+                    <img src="img/SPARTA/1.png">
+                    <div class="card-body">
+                        <h3>SPARTA - Vocabulary Notebook</h3>
+                        <span class="badge python">Python</span>
+                    </div>
+                </a>
+            </div>
+    
+            <!-- DESIGN -->
+            <div class="projects design hidden">
+                <div class="card image-only">
+                    <img src="img/Design/1.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/7.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/3.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/6.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/12.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/13.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/15.png" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/Design/21.png" onclick="zoom(this)">
+                </div>
+            </div>
+    
+            <!-- PROJECT -->
+            <!-- <div class="projects project hidden">
+                <div class="card image-only">
+                    <img src="img/project/1.jpg" onclick="zoom(this)">
+                </div>
+                <div class="card image-only">
+                    <img src="img/project/2.jpg" onclick="zoom(this)">
+                </div>
+            </div> -->
+    
+        </div>
+    </section>
+    
+
+    <section id="contact" class="section dark">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: rifkiachd12@example.com</p>
+            <p>LinkedIn: linkedin.com/in/rifki-achmad-fahriza</p>
+            <p>Telp : 6283160602201</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 RIFKI ACHMAD FAHRIZA. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function zoom(img){
+            const z = document.querySelector('.zoom');
+            z.querySelector('img').src = img.src;
+            z.classList.add('show');
+        }
+
+        function filterProject(type){
+            document.querySelectorAll('.projects').forEach(p => p.classList.add('hidden'));
+            document.querySelector('.projects.'+type).classList.remove('hidden');
+
+            document.querySelectorAll('.project-menu button').forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+        
+
+</body>
+
+</html>
